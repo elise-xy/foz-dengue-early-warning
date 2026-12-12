@@ -1,0 +1,10 @@
+# Local study data and generated analysis outputs.
+/data/
+/tables/
+
+# Local Python environment and caches.
+/.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
